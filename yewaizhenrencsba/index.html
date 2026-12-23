@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>野外真人CS_户外拓展基地_团队对抗体验</title>
+<meta name="description" content="野外真人CS品牌官网，提供户外拓展、团队对抗、亲子体验等多场景真人CS项目，专业装备与安全保障，预约咨询一站式。">
+<meta name="keywords" content="野外真人CS,户外拓展,团队对抗,真人CS基地">
+<meta name="author" content="野境真人CS">
+<meta property="og:title" content="野外真人CS_户外拓展基地_团队对抗体验">
+<meta property="og:description" content="野外真人CS品牌官网，提供户外拓展、团队对抗、亲子体验等多场景真人CS项目，专业装备与安全保障。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yescs.example/">
+<style>
+:root{
+  --primary:#1f6f5c;
+  --primary-dark:#124a3d;
+  --primary-light:#3fa284;
+  --accent:#e8a13b;
+  --ink:#1f2a28;
+  --ink-soft:#4a5a57;
+  --line:#dbe6e2;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,111,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--accent);color:#1a1a1a;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  display:grid;place-items:center;color:#fff;font-size:.75rem;font-weight:700;
+}
+nav.main{margin-left:auto;}
+nav.main ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e3f0ea;color:var(--primary-dark);text-decoration:none;}
+nav.main a.active{background:var(--primary);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  color:var(--primary-dark);border-radius:10px;padding:.45rem .7rem;font-weight:700;
+}
+@media(max-width:900px){
+  .nav-toggle{display:block;}
+  nav.main{display:none;width:100%;margin:0;}
+  nav.main.open{display:block;padding-bottom:.6rem;}
+  nav.main ul{flex-direction:column;gap:.1rem;}
+  nav.main a{padding:.6rem .8rem;border-radius:10px;}
+  .nav-inner{flex-wrap:wrap;}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#f2fbf7;overflow:hidden;
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 55%,#2c8a6f);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(232,161,59,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:4rem 0 3.4rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.4rem + 2.2vw,3.1rem);
+  line-height:1.25;margin:0 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd48a;}
+.hero p.lead{font-size:clamp(1rem,.95rem + .4vw,1.14rem);color:#d8efe6;margin:0 0 1.6rem;max-width:34em;}
+.hero .btns{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;transition:transform .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#221a06;}
+.btn-primary:hover{background:#f6b855;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eafaf3;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 50px rgba(0,0,0,.28);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{line-height:1.3;}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd48a;}
+.hero-stats small{color:#cde7dc;font-size:.82rem;}
+@media(max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem;}
+  .hero-figure{order:-1;}
+}
+
+/* Generic section */
+section{padding:3.4rem 0;}
+section:nth-child(even){background:#eef5f1;}
+.sec-head{max-width:52em;margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:800;
+  color:var(--primary-light);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.95rem);margin:0 0 .6rem;line-height:1.35;}
+h3{font-size:1.12rem;margin:0 0 .5rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+/* Feature grid */
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:620px){.g3,.g2{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,111,92,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdcd0;}
+.card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.95rem;}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--primary-dark);
+  background:#e3f0ea;border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem;
+}
+
+/* Projects filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+}
+.search-box input{
+  border:0;background:transparent;padding:.35rem .2rem;font:inherit;color:var(--ink);
+  min-width:9rem;outline:none;
+}
+.search-box button{
+  background:var(--primary);color:#fff;border:0;border-radius:999px;padding:.4rem .95rem;font-weight:700;font-size:.88rem;
+}
+.search-box button:hover{background:var(--primary-dark);}
+@media(max-width:620px){.search-box{margin-left:0;width:100%;}}
+.project{
+  display:flex;flex-direction:column;overflow:hidden;padding:0;
+}
+.project .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dcebe4;}
+.project .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.project:hover .thumb img{transform:scale(1.06);}
+.project .thumb .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,74,61,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.18rem .65rem;border-radius:999px;
+}
+.project .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+.project .meta{display:flex;gap:.9rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap;}
+.project .actions{display:flex;gap:.6rem;margin-top:.8rem;align-items:center;}
+.like-btn,.fav-btn{
+  background:#eef5f1;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.84rem;font-weight:700;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);}
+.like-btn.on{background:#ffe9c4;border-color:var(--accent);color:#8a5a06;}
+.fav-btn.on{background:#d9f0e7;border-color:var(--primary-light);color:var(--primary-dark);}
+.no-result{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+@media(max-width:860px){.split{grid-template-columns:1fr;}}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-soft);}
+.check-list li::before{
+  content:"✔";position:absolute;left:0;top:.05rem;color:var(--primary);
+  font-weight:800;font-size:.85rem;
+}
+
+/* Flow / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;
+  font-weight:800;margin-bottom:.6rem;
+}
+.step p{color:var(--ink-soft);font-size:.93rem;margin:.2rem 0 0;}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:520px){.steps{grid-template-columns:1fr;}}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ic{color:var(--primary);font-size:1.2rem;line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;
+  color:var(--ink-soft);font-size:.95rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+
+/* News */
+.news-list{display:grid;gap:.9rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:1.05rem 1.2rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#bcdcd0;transform:translateX(3px);}
+.news-item time{font-size:.82rem;color:var(--ink-soft);white-space:nowrap;}
+.news-item h3{font-size:1.02rem;margin:0;}
+.news-item p{margin:.15rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+@media(max-width:640px){
+  .news-item{grid-template-columns:1fr;}
+}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));
+  color:#eefaf4;border-radius:20px;padding:2.4rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfe9df;max-width:44em;margin:0 auto 1.4rem;}
+
+/* Footer */
+footer.site{background:#0f3a30;color:#b9d6cb;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+footer.site h4{color:#e7f6ef;font-size:1rem;margin:0 0 .7rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid p{margin:.2rem 0;font-size:.9rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem;}
+.foot-grid a{color:#b9d6cb;}
+.foot-grid a:hover{color:#fff;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:540px){.foot-grid{grid-template-columns:1fr;}}
+
+/* Floating */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(18,74,61,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12251f;color:#eafff6;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsActivityLocation",
+  "name":"野外真人CS",
+  "description":"野外真人CS品牌官网，提供户外拓展、团队对抗、亲子体验等多场景真人CS项目，专业装备与安全保障。",
+  "url":"https://www.yescs.example/",
+  "telephone":"400-000-0000",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"杭州"},
+  "openingHours":"Mo-Su 08:30-18:00",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"团队对抗赛"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"亲子体验营"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"企业拓展定制"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="野外真人CS 首页">
+      <span class="dot" aria-hidden="true">CS</span>野外真人CS
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌介绍</a></li>
+        <li><a href="#projects">场景项目</a></li>
+        <li><a href="#equipment">装备安全</a></li>
+        <li><a href="#process">参与流程</a></li>
+        <li><a href="#news">营期资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">野外真人CS，把团队默契打出来<span>。</span></h1>
+        <p class="lead">在林间、草坡与废弃营地之间，用真实的战术对抗换回久违的专注与配合。野外真人CS不是单纯的射击游戏，而是把体能、判断、沟通和信任放进同一场任务里的户外体验。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#projects">查看场景项目</a>
+          <a class="btn btn-ghost" href="#contact">预约免费场勘</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><small>年户外运营经验</small></div>
+          <div><b>8</b><small>类野外实景战场</small></div>
+          <div><b>4.9</b><small>季度满意度评分</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?auto=format&fit=crop&w=900&q=70"
+             alt="野外真人CS队员在林地掩体间进行战术对抗" width="900" height="600" loading="eager" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌介绍</span>
+        <h2 id="aboutTitle">我们做的是野外真人CS的长线体验</h2>
+        <p>野外真人CS的魅力，一半在枪械与掩体，一半在溪流、草坡、竹林这些真实地形。我们把场地维护、装备管理、裁判执行和安全预案做成一整套可复制的流程，让每一场对抗都能放心开打。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">实景战场</span>
+          <h3>地形即战术</h3>
+          <p>天然沟渠、倒木、土坡与竹林构成掩体系统，野外真人CS的走位不能照搬室内场，必须读懂地形、判断射界，队伍之间的沟通因此变得更真实。</p>
+        </article>
+        <article class="card">
+          <span class="tag">专业装备</span>
+          <h3>装备定期维护</h3>
+          <p>每套器材在开赛前完成电量、气压与命中检测三项检查，护目镜、面罩与手套按人分配并消毒，野外真人CS的安全底线来自管理而不是运气。</p>
+        </article>
+        <article class="card">
+          <span class="tag">安全管理</span>
+          <h3>裁判全程跟随</h3>
+          <p>裁判负责规则讲解、阵亡判定与节奏控制，遇雨天或体力透支立即调整场次，野外真人CS的体验强度可以按参与者状态灵活下调。</p>
+        </article>
+        <article class="card">
+          <span class="tag">团队定制</span>
+          <h3>任务化设计</h3>
+          <p>夺旗、护送、据点攻防、解救人质等任务可根据团队规模组合，野外真人CS因此能匹配新人破冰、部门融合与年度团建等不同目标。</p>
+        </article>
+        <article class="card">
+          <span class="tag">亲子友好</span>
+          <h3>轻量对抗模式</h3>
+          <p>为家庭用户准备低强度、短时长的野外真人CS体验，强调观察、协作与规则意识，孩子与家长可在同一场次中完成配合任务。</p>
+        </article>
+        <article class="card">
+          <span class="tag">营地服务</span>
+          <h3>一站式配套</h3>
+          <p>集结区、更衣区、补给点与休息棚沿场地布置，结束后可就近安排简餐与复盘，减少野外真人CS活动中的转运与等待。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">场景项目</span>
+        <h2 id="projTitle">按人群与目标挑选你的野外真人CS项目</h2>
+        <p>点击标签筛选，或在搜索框输入项目名称、人群或关键词，立即过滤下方项目卡片。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="项目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="team">团队对抗</button>
+        <button class="chip" data-filter="company">企业拓展</button>
+        <button class="chip" data-filter="family">亲子体验</button>
+        <button class="chip" data-filter="camp">营期活动</button>
+        <div class="search-box">
+          <label for="projSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索项目</label>
+          <input id="projSearch" type="search" placeholder="搜索项目或人群…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="projectGrid">
+        <article class="card project" data-cat="team" data-key="夺旗攻防 团队 战术">
+          <div class="thumb">
+            <span class="badge">热门</span>
+            <img src="https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?auto=format&fit=crop&w=700&q=70"
+                 alt="野外真人CS夺旗攻防项目中队员在草坡掩体后观察" width="700" height="440" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>夺旗攻防战</h3>
+            <div class="meta"><span>90分钟</span><span>16–40人</span><span>难度 ★★★</span></div>
+            <p>双旗对峙，攻守互换。野外真人CS中最经典的团队赛制，考验指挥、掩护与冲刺时机的配合。</p>
+            <div class="actions">
+              <button class="like-btn" data-like="12"><span aria-hidden="true">👍</span> 点赞 <b>128</b></button>
+              <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project" data-cat="company" data-key="企业拓展 部门融合 破冰">
+          <div class="thumb">
+            <span class="badge">团建首选</span>
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=70"
+                 alt="企业团队在野外真人CS场地集合听教练讲解规则" width="700" height="440" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>企业拓展定制赛</h3>
+            <div class="meta"><span>半天</span><span>20–80人</span><span>难度 ★★</span></div>
+            <p>围绕部门融合设计任务链，野外真人CS对抗后加入复盘环节，把场上协作经验带回日常工作。</p>
+            <div class="actions">
+              <button class="like-btn"><span aria-hidden="true">👍</span> 点赞 <b>96</b></button>
+              <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project" data-cat="family" data-key="亲子 家庭 轻量">
+          <div class="thumb">
+            <span class="badge">亲子友好</span>
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=70"
+                 alt="家长与孩子在野外真人CS营地林间小径上牵手同行" width="700" height="440" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>亲子轻量体验</h3>
+            <div class="meta"><span>60分钟</span><span>家庭组队</span><span>难度 ★</span></div>
+            <p>低强度野外真人CS任务，以寻找物资、共同守护据点为主线，强调规则意识与家庭配合。</p>
+            <div class="actions">
+              <button class="like-btn"><span aria-hidden="true">👍</span> 点赞 <b>74</b></button>
+              <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project" data-cat="camp" data-key="夏令营 营期 青少年">
+          <div class="thumb">
+            <span class="badge">营期</span>
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=70"
+                 alt="青少年野外真人CS夏令营在营地帐篷前集合训练" width="700" height="440" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>青少年野战营期</h3>
+            <div class="meta"><span>3天2晚</span><span>12–30人</span><span>难度 ★★</span></div>
+            <p>把野外真人CS与定向、急救常识、营地生活结合，帮助青少年建立体能与胆量之外的规则意识。</p>
+            <div class="actions">
+              <button class="like-btn"><span aria-hidden="true">👍</span> 点赞 <b>110</b></button>
+              <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project" data-cat="team" data-key="据点攻防 夜战 战术">
+          <div class="thumb">
+            <span class="badge">进阶</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="夜色下的野外真人CS林间据点攻防照明场景" width="700" height="440" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>夜幕据点攻防</h3>
+            <div class="meta"><span>100分钟</span><span>18–30人</span><span>难度 ★★★★</span></div>
+            <p>夜间限光条件下推进据点，野外真人CS的听声辨位与灯光信号在此发挥关键作用，适合有基础的团队。</p>
+            <div class="actions">
+              <button class="like-btn"><span aria-hidden="true">👍</span> 点赞 <b>63</b></button>
+              <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project" data-cat="company" data-key="部门 融合 破冰 半日">
+          <div class="thumb">
+            <span class="badge">破冰</span>
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70"
+                 alt="新同事在野外真人CS场地热身并领取防护装备" width="700" height="440" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>新手破冰专场</h3>
+            <div class="meta"><span>75分钟</span><span>10–24人</span><span>难度 ★</span></div>
+            <p>规则讲解与热身对抗各占一半，野外真人CS新手专场用简短任务快速拉近陌生成员之间的距离。</p>
+            <div class="actions">
+              <button class="like-btn"><span aria-hidden="true">👍</span> 点赞 <b>81</b></button>
+              <button class="fav-btn" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="no-result" id="noResult" hidden>没有找到匹配的野外真人CS项目，换个关键词试试，或点击“全部”查看完整列表。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipment" aria-labelledby="equipTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=70"
+               alt="野外真人CS装备区整齐摆放的护目镜发射器与防护背心" width="800" height="560" loading="lazy">
+        </figure>
+        <div>
+          <span class="kicker" style="display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:800;color:var(--primary-light);">装备安全</span>
+          <h2 id="equipTitle">野外真人CS的安全，从装备交接开始</h2>
+          <p>我们把野外真人CS的安全管理拆成可执行的环节：入场前逐人核验装备、比赛中裁判旁站、结束后统一回收检测。相较只强调对抗刺激的玩法，这套流程更适合连续多场次、多人数的团队活动。</p>
+          <ul class="check-list">
+            <li>护目镜与面罩按人脸尺寸适配，佩戴后方可领取发射器</li>
+            <li>冷媒驱动，弹道初速在安全范围内，远距离精准度靠装备维护保证</li>
+            <li>每场设置安全通道与暂停手势，裁判负责即时叫停</li>
+            <li>雨天启用防滑路线与缩短赛程预案，野外真人CS不冒风险开赛</li>
+            <li>配备急救包与应急联络流程，工作人员持有基础救护培训记录</li>
+            <li>结束统一清洁消毒，护具按批次登记，便于追踪维护状态</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">参与流程</span>
+        <h2 id="processTitle">从咨询到开赛，野外真人CS只需四步</h2>
+        <p>流程节点明确，团队只需确认人数、时间与目标，其余由营地完成准备。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>告知人数、年龄段与活动目标，顾问匹配对应的野外真人CS场次与时长。</p>
+        </div>
+        <div class="step">
+          <h3>场勘与方案</h3>
+          <p>确认战场区域、集合点与停车动线，输出分组表与任务说明，方便提前通知。</p>
+        </div>
+        <div class="step">
+          <h3>装备交接</h3>
+          <p>到场后分发护目镜与背心，完成规则讲解、热身与安全提示。</p>
+        </div>
+        <div class="step">
+          <h3>开赛与复盘</h3>
+          <p>裁判控场推进多轮对抗，结束后集合复盘，把野外真人CS的经验落到具体动作上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">营期资讯</span>
+        <h2 id="newsTitle">野外真人CS近期动态与营地公告</h2>
+        <p>营地排期、新开场区与活动回顾，帮助你安排下一次野外真人CS出行。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <div>
+            <h3>北坡新掩体区完成验收</h3>
+            <p>新增三处土坡与倒木掩体，野外真人CS攻防线更长，适合30人以上团队展开分路推进。</p>
+          </div>
+          <button class="chip" data-toast="已复制该条资讯链接">复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <div>
+            <h3>冬季装备检测周顺利结束</h3>
+            <p>全部发射器与护目镜完成检测与更换，野外真人CS的低温出赛稳定性进一步提升。</p>
+          </div>
+          <button class="chip" data-toast="已复制该条资讯链接">复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-16">2026-11-16</time>
+          <div>
+            <h3>周末亲子专场加开两场</h3>
+            <p>应家庭用户需求，野外真人CS亲子轻量体验在周六上午与周日下午各增开一场。</p>
+          </div>
+          <button class="chip" data-toast="已复制该条资讯链接">复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <div>
+            <h3>企业拓展专班开放预约</h3>
+            <p>面向部门融合与年度团建，提供半日与全天两种野外真人CS方案，可定制任务与复盘。</p>
+          </div>
+          <button class="chip" data-toast="已复制该条资讯链接">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于野外真人CS，出发前最常被问到的几件事</h2>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">完全没有经验，可以参加野外真人CS吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。新手专场会先做十分钟规则讲解与模拟走位，前两轮以熟悉地形为主，裁判会主动控节奏。野外真人CS的入门重点不是打准，而是知道什么时候移动、什么时候报位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一场野外真人CS大约需要多长时间？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规团队赛含装备交接、规则讲解与两到三轮对抗，整体在90分钟左右。企业拓展场次会延长到半天，亲子轻量体验约60分钟。建议预留20分钟集合与更衣时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">野外真人CS会受伤吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>防护到位可显著降低风险。所有参与者必须佩戴护目镜与面罩，安全距离内有暂停手势，营地设有急救包和应急联络流程。剧烈跑动前请如实告知身体状况，膝盖或腰部旧伤可申请低强度场次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下雨天还能进行野外真人CS吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>小雨可正常进行，营地会启用防滑路线并缩短单轮时长；中雨以上转为室内战术讲解与小型对抗，或将场次免费顺延。变更会在开赛前两小时通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只做半天、单场体验吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。半小时到一小时的单场体验适合临时组队。人数在8人以上时建议提前一天预约，以便安排裁判与装备批次；周末与节假日场次较满，建议提前三到五天。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">野外真人CS对服装有什么要求？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议穿长袖长裤与防滑运动鞋，避免裙装、凉鞋与易挂饰物。营地提供防护背心与护具，个人可自备手套和浅色内搭，便于在林间识别队友。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contactTitle">把下一次团队活动，交给野外真人CS</h2>
+        <p>留下人数、日期与活动目标，顾问将在一个工作日内给出场地建议、任务方案与报价，并安排一次免费场勘。</p>
+        <div class="btns" style="justify-content:center;">
+          <button class="btn btn-primary" data-toast="预约咨询已提交，顾问将尽快联系你">立即预约咨询</button>
+          <button class="btn btn-ghost" style="border-color:rgba(255,255,255,.6);" data-toast="咨询电话 400-000-0000 已复制">电话咨询 400-000-0000</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>野外真人CS营地</h4>
+        <p>专注户外实景对抗与团队协作体验，提供装备、裁判、安全预案与营地配套的一站式服务。</p>
+        <p>开放时间：每日 08:30–18:00</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#projects">场景项目</a></li>
+          <li><a href="#equipment">装备安全</a></li>
+          <li><a href="#process">参与流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门体验</h4>
+        <ul>
+          <li><a href="#projects">夺旗攻防战</a></li>
+          <li><a href="#projects">企业拓展定制赛</a></li>
+          <li><a href="#projects">亲子轻量体验</a></li>
+          <li><a href="#projects">青少年野战营期</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与预约</h4>
+        <ul>
+          <li>咨询电话：400-000-0000</li>
+          <li>邮箱：hello@yescs.example</li>
+          <li>地址：杭州市余杭区林场路 18 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 野外真人CS. 保留所有权利.</span>
+      <span>户外拓展 · 团队对抗 · 真人CS基地</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showToast(btn.getAttribute('data-toast')); });
+  });
+
+  /* 项目筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#projectGrid .project'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('projSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    showToast(q ? '已按“' + q + '”筛选野外真人CS项目' : '已显示全部项目');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? n + 1 : n - 1;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = (on ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">★</span> 收藏');
+      showToast(on ? '已加入收藏，稍后可在咨询时告知顾问' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
